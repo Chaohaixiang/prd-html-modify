@@ -1,0 +1,24 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+.tmp/
+temp/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Claude/local runtime state
+.claude/
